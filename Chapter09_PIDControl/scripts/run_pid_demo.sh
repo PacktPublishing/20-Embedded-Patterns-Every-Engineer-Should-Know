@@ -6,7 +6,7 @@ project_dir="$(pwd)"
 
 if [[ ! -f "${project_dir}/CMakeLists.txt" ||
       ! -f "${project_dir}/scripts/plot_pid_response.py" ]]; then
-    echo "Error: run_pid_demo.sh must be run from the smoker_pid directory." >&2
+    echo "Error: run_pid_demo.sh must be run from the Chapter09_PIDControl directory." >&2
     echo "Current directory: ${project_dir}" >&2
     exit 1
 fi
