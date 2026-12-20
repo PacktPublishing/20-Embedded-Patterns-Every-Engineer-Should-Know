@@ -19,3 +19,5 @@ if(NOT TARGET Common)
 endif()
 
 add_subdirectory(nmea_sim)
+add_subdirectory(heap_monitor)
+add_subdirectory(measurement_generator)

@@ -3,7 +3,8 @@ cmake_minimum_required(VERSION 3.22.1)
 project(EmbeddedPatterns LANGUAGES CXX)
 
 add_subdirectory(Common)
-add_subdirectory(AppendixA)
+add_subdirectory(Tools)
+#add_subdirectory(AppendixA)
 
 add_subdirectory(Chapter03_EventLoops)
 add_subdirectory(Chapter04_QueuesBuffersBackpressure)
