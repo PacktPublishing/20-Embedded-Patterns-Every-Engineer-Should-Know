@@ -8,8 +8,8 @@ MODE="all"
 PERIOD_MS=10
 SAMPLES=2000
 WORK_US=500
-PROBE_CPU=1
-STRESS_CPU=2
+PROBE_CPU=0
+STRESS_CPU=1
 STRESS_TIMEOUT="25s"
 STRESS_WORKERS=1
 OUT_DIR="results/ch06"
@@ -35,8 +35,8 @@ Options:
 
 Examples:
   $0 --mode all
-  $0 --mode same-core --probe-cpu 1
-  $0 --mode isolated --probe-cpu 1 --stress-cpu 2
+  $0 --mode same-core --probe-cpu 0
+  $0 --mode isolated --probe-cpu 0 --stress-cpu 1
 EOF
 }
 
@@ -44,7 +44,7 @@ while [[ $# -gt 0 ]]; do
     case "$1" in
         --mode) MODE="$2"; shift 2 ;;
         --period-ms) PERIOD_MS="$2"; shift 2 ;;
-        --samples) SAMPLES="$2"; shift 2 ;;
+        --samples) SAMPLES="$3"; shift 2 ;;
         --work-us) WORK_US="$2"; shift 2 ;;
         --probe-cpu) PROBE_CPU="$2"; shift 2 ;;
         --stress-cpu) STRESS_CPU="$2"; shift 2 ;;
